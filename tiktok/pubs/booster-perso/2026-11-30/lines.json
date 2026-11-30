@@ -1,0 +1,50 @@
+[
+ {
+  "who": "naif",
+  "start": 0.25,
+  "end": 3.772,
+  "text": "Frérot, je veux booster ma page, mais je n'ai pas de carte bancaire."
+ },
+ {
+  "who": "expert",
+  "start": 4.052,
+  "end": 7.519,
+  "text": "Pas besoin. Sur Booster Perso, tu payes par Mobile Money."
+ },
+ {
+  "who": "naif",
+  "start": 7.799,
+  "end": 10.303,
+  "text": "Lequel ? Moi, j'ai Orange Money."
+ },
+ {
+  "who": "expert",
+  "start": 10.583,
+  "end": 17.644,
+  "text": "Orange Money, Moov Money, Wave, MTN MoMo… selon ton pays. Et la carte aussi, si tu en as une."
+ },
+ {
+  "who": "naif",
+  "start": 17.924,
+  "end": 19.241,
+  "text": "Et les prix, c'est en quoi ?"
+ },
+ {
+  "who": "expert",
+  "start": 19.521,
+  "end": 24.767,
+  "text": "En francs CFA. Tu vois le total avant de payer, tu valides, et c'est parti."
+ },
+ {
+  "who": "naif",
+  "start": 25.047,
+  "end": 26.982,
+  "text": "Donc tout se fait depuis mon téléphone ?"
+ },
+ {
+  "who": "expert",
+  "start": 27.262,
+  "end": 31.56,
+  "text": "Exactement. booster.perso.bf. Le lien est à l'écran."
+ }
+]

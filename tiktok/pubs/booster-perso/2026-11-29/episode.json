@@ -1,0 +1,123 @@
+{
+ "date": "2026-11-29",
+ "format": "dialogue",
+ "template": "template_dialogue.html",
+ "topic": "Angle 11 — Attendre ou te lancer aujourd'hui ? (écran partagé 2 chemins)",
+ "output": "bp_2026-11-29_deux-chemins.mp4",
+ "voices": {
+  "narrateur": "3Tp5mYhT9wrfnry9pzvV (Hugo)"
+ },
+ "sources": [
+  "DB my_services 29/11/2026 : TikTok Video Vues HQ 200 F/1000 ; aucune promo active"
+ ],
+ "css": "#tabs{gap:8px;left:24px;right:24px}#tabs div{font-size:21px;padding:9px 11px;border-width:3px} .row-c{display:flex;align-items:center;gap:20px;background:#fff;border:4px solid #16131C;box-shadow:8px 8px 0 #16131C;padding:12px 18px;margin-bottom:20px} .row-c .n{flex:none;width:64px;height:64px;background:#7C3AED;color:#fff;display:grid;place-items:center;font-weight:900;font-size:30px} .row-c .k{font-weight:900;font-size:30px;text-transform:uppercase;width:210px;flex:none} .chip{display:inline-block;border:3px solid #16131C;padding:6px 12px;font-weight:800;font-size:24px;margin-right:8px;background:#fff} .chip.on{background:#16131C;color:#fff} .url{display:flex;align-items:center;gap:14px;background:#fff;border:4px solid #16131C;box-shadow:8px 8px 0 #16131C;padding:14px 20px;font-weight:800;font-size:34px;margin:22px 0 26px} .url i{font-style:normal} .pay{background:#FFB300;color:#16131C;font-weight:900;font-size:28px;padding:10px 16px;border:3px solid #16131C;text-transform:uppercase} .bar{height:28px;border:4px solid #16131C;background:#fff;margin-top:18px;position:relative} .bar i{position:absolute;left:0;top:0;bottom:0;background:#7C3AED} .live{display:inline-block;background:#FF2D55;color:#fff;font-weight:900;font-size:40px;padding:8px 18px;border:4px solid #16131C} .brand{font-weight:900;font-size:110px;line-height:.95;letter-spacing:-3px;text-transform:uppercase} :root{--blue:#C13BE8;--violet:#8B5CF6;--grey:#6E7290;--line:#20243A}\nhtml,body{background:#14172A;color:#fff} #stage{background-color:#14172A}\n#caps .line{color:#fff} #caps .w{color:#6E7290} #caps .w.said{color:#fff} #caps .w.on{color:#FFC83D}\n.title b,.brand-t b{background:linear-gradient(90deg,#9B3FE6,#E03AD6);-webkit-background-clip:text;background-clip:text;color:transparent}\n.tag{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;border-radius:6px}\n.card,.row-c,.url,.tile{color:#16131C;border-color:#0B0D18}\n.card{box-shadow:12px 12px 0 #9B3FE6;border-radius:18px} .row-c,.url{box-shadow:8px 8px 0 #9B3FE6;border-radius:12px} .tile{box-shadow:8px 8px 0 #9B3FE6;border-radius:14px}\n.row-c .n{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:10px} .chip{border-radius:999px;border-color:#16131C} .chip.on{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;border-color:transparent}\n#tabs div{background:#1E2238;color:#8A8DA8;border-color:#3A3F5C;border-radius:8px} #tabs div.on{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;box-shadow:none;border-color:transparent} #tabs div.done{color:#fff}\n.who{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:6px}\n.btn{background:linear-gradient(90deg,#9B3FE6,#E03AD6);box-shadow:0 10px 30px rgba(224,58,214,.45);border-radius:999px}\n.sticker{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-color:#fff;box-shadow:8px 8px 0 #FFC83D;border-radius:12px}\n.think{color:#C13BE8} .bar i{background:linear-gradient(90deg,#9B3FE6,#E03AD6)} .pay{border-radius:999px}\n.logo{display:flex;align-items:center;justify-content:center;gap:22px} .logo .ic2{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#6D5BF0,#E03AD6);display:grid;place-items:center;font-size:66px;box-shadow:0 0 0 6px #fff,0 0 0 10px #16131C}\n.brand-t{font-weight:900;font-size:84px;line-height:.92;letter-spacing:-2px;text-transform:uppercase;text-align:left;color:#16131C}\n.badge2{display:inline-block;border:2px solid #3A3F5C;background:#1E2238;color:#fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:28px} .chip{color:#16131C;background:#fff} .chip.on{color:#fff} #panel{container-type:size;background:radial-gradient(120% 80% at 50% 0%,#2A1F4E 0%,#14172A 60%);border-left:4px solid #9B3FE6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4.5cqw;padding:6cqw;color:#fff}\n#panel .pl{display:flex;align-items:center;gap:3cqw;justify-content:center} #panel .pi{width:16cqw;height:16cqw;border-radius:50%;background:linear-gradient(135deg,#6D5BF0,#E03AD6);display:grid;place-items:center;font-size:9cqw;box-shadow:0 0 0 1cqw #fff}\n#panel .pn{font-weight:900;font-size:11cqw;line-height:.9;text-transform:uppercase;text-align:left;letter-spacing:-.3cqw} #panel .pn b{background:linear-gradient(90deg,#9B3FE6,#E03AD6);-webkit-background-clip:text;background-clip:text;color:transparent}\n#panel .ph{font-weight:900;font-size:8.2cqw;line-height:1.08;text-transform:uppercase} #panel .ph b{color:#FFC83D}\n#panel .pc{display:flex;flex-wrap:wrap;gap:1.6cqw;justify-content:center} #panel .pc span{background:#fff;color:#16131C;border-radius:999px;font-weight:800;font-size:4.6cqw;padding:1.2cqw 3cqw}\n#panel .pb{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:999px;font-weight:900;font-size:6.4cqw;padding:3.4cqw 6cqw;box-shadow:0 1.5cqw 5cqw rgba(224,58,214,.5)} #panel .pb small{display:block;font-size:4.4cqw;font-weight:700;opacity:.95;text-transform:none}\n#panel .pm{background:#FFB300;color:#16131C;border-radius:999px;font-weight:900;font-size:4.6cqw;padding:1.8cqw 3.6cqw} #panel .pp{font-weight:700;font-size:4.6cqw;color:#C9CBE0} #panel .px{display:none;font-weight:900;font-size:10cqw;line-height:1.05;text-transform:uppercase} #panel .px b{color:#FFC83D} @container (min-aspect-ratio: 1/1){ #panel>*{zoom:.62} #panel{gap:2.6cqh} }\n@container (max-width: 400px){ #panel .ph,#panel .pc,#panel .pp{display:none} #panel{gap:7cqw} #panel .pl{flex-direction:column} #panel .pi{width:40cqw;height:40cqw;font-size:22cqw} #panel .pn{font-size:17cqw;text-align:center} #panel .pb{font-size:10cqw;padding:5cqw 6cqw;border-radius:6cqw} #panel .pb small{font-size:7.4cqw} #panel .pm{font-size:7cqw;border-radius:5cqw;line-height:1.3} #panel .px{display:block} }\n.cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:20px}\n.col{background:#fff;color:#16131C;border:4px solid #0B0D18;border-radius:20px;padding:22px 20px;min-height:430px}\n.col.c1{box-shadow:8px 8px 0 #3A3F5C}.col.c2{box-shadow:8px 8px 0 #9B3FE6}\n.col .hd2{font-weight:900;font-size:34px;text-transform:uppercase;margin-bottom:14px}.col.c2 .hd2{color:#9B3FE6}.col.c1 .hd2{color:#6E7290}\n.col .it{font-weight:800;font-size:32px;padding:12px 0;border-top:2px dashed #E3E1EC}\n.dim{opacity:.35;filter:grayscale(1)}\n.bigq{font-weight:900;font-size:110px;line-height:.95;text-align:center;text-transform:uppercase}.bigq b{background:linear-gradient(90deg,#9B3FE6,#E03AD6);-webkit-background-clip:text;background-clip:text;color:transparent}\n",
+ "panel": "<div class='pl'><div class='pi'>🚀</div><div class='pn'>Booster<br><b>Perso</b></div></div><div class='px'>Abonnés<br><b>Likes</b><br>Vues</div><div class='ph'>Boostez vos <b>abonnés</b>, <b>likes</b> et <b>vues</b></div><div class='pc'><span>TikTok</span><span>Facebook</span><span>Instagram</span><span>+7</span></div><div class='pp'>🌍 Dispo dans 14 pays africains</div><div class='pb'>COMMANDER<small>booster.perso.bf</small></div><div class='pm'>📱 Orange · Moov · MTN · Wave</div>",
+ "characters": {
+  "naif": {
+   "img": "assets/avatar_cutout.png",
+   "label": "Chemin 1"
+  },
+  "expert": {
+   "img": "assets/perso_bleu_cutout.png",
+   "label": "Chemin 2"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 1.0,
+   "cast": {
+    "naif": {
+     "x": 270,
+     "h": 820
+    },
+    "expert": {
+     "x": 810,
+     "h": 820
+    }
+   },
+   "html": "<div class='bigq' data-at='0.05' style='margin-top:120px'>2<br><b>chemins</b></div>"
+  },
+  {
+   "start": 1.0,
+   "end": 6.2,
+   "cast": {
+    "naif": {
+     "x": 270,
+     "h": 860
+    },
+    "expert": {
+     "x": 810,
+     "h": 760,
+     "o": 0.45
+    }
+   },
+   "html": "<div class='cols'><div class='col c1'><div class='hd2'>Chemin 1 ⏳</div><div class='it' data-at='1.0' data-anim='slide'>📱 Tu postes</div><div class='it' data-at='1.95' data-anim='slide'>⏳ Tu attends…</div><div class='it' data-at='3.1' data-anim='slide'>🤞 Tu espères</div></div><div class='col c2 dim'><div class='hd2'>Chemin 2 🚀</div></div></div>"
+  },
+  {
+   "start": 6.2,
+   "end": 12.6,
+   "cast": {
+    "naif": {
+     "x": 270,
+     "h": 700,
+     "o": 0.45
+    },
+    "expert": {
+     "x": 810,
+     "h": 880
+    }
+   },
+   "html": "<div class='cols'><div class='col c1 dim'><div class='hd2'>Chemin 1 ⏳</div><div class='it'>📱 Tu postes</div><div class='it'>⏳ Tu attends…</div><div class='it'>🤞 Tu espères</div></div><div class='col c2'><div class='hd2'>Chemin 2 🚀</div><div class='it' data-at='1.0' data-anim='slide'>📱 Tu postes</div><div class='it' data-at='1.9' data-anim='slide'>🚀 Coup de pouce</div><div class='it' data-at='3.3' data-anim='slide' style='font-size:26px'>Vues · Likes · Abonnés</div><div class='it' data-at='5.3' data-anim='pop' style='color:#9B3FE6'>Booster Perso</div></div></div>"
+  },
+  {
+   "start": 12.6,
+   "end": 17.9,
+   "cast": {
+    "naif": {
+     "x": 200,
+     "h": 560,
+     "o": 0.4
+    },
+    "expert": {
+     "x": 850,
+     "h": 760
+    }
+   },
+   "html": "<span class='tag'>Chemin 2 · Booster Perso</span><div class='gap'></div><div class='row-c' data-at='0.15' data-anim='slide'><div class='n'>1</div><div class='k'>Réseau</div><div><span class='chip on'>TikTok</span><span class='chip'>Facebook</span></div></div><div class='row-c' data-at='1.3' data-anim='slide'><div class='n'>2</div><div class='k'>Ton lien</div><div style='font-weight:700;font-size:26px;color:#555'>🔗 juste le lien</div></div><div class='row-c' data-at='2.2' data-anim='slide'><div class='n'>3</div><div class='k'>Paiement</div><div><span class='pay' style='font-size:24px'>📱 Mobile Money</span></div></div><div class='row-c' data-at='3.6' data-anim='slide'><div class='n'>4</div><div class='k'>Suivi</div><div style='font-weight:800;font-size:28px'>📲 en direct</div></div>"
+  },
+  {
+   "start": 17.9,
+   "end": 21.4,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 680,
+     "o": 0.95
+    },
+    "expert": {
+     "x": 830,
+     "h": 860
+    }
+   },
+   "html": "<span class='tag'>Aujourd'hui sur le site</span><div class='card center' data-at='0.6' style='margin-top:26px;padding:34px'><div style='font-weight:900;font-size:56px;text-transform:uppercase'>1 000 vues TikTok</div><div class='bigq' data-at='1.8' data-anim='pop' style='font-size:130px;margin-top:10px'><b>200 F</b></div><div style='font-weight:700;font-size:26px;color:#777;margin-top:10px'>Prix affiché le 29/11/2026 · peut changer</div></div>"
+  },
+  {
+   "start": 21.4,
+   "end": 25.7,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 700,
+     "o": 0.95
+    },
+    "expert": {
+     "x": 830,
+     "h": 800
+    }
+   },
+   "html": "<div class='card' data-at='0.05' style='margin-top:10px;padding:40px 30px'><div class='logo'><div class='ic2'>🚀</div><div class='brand-t'>Booster<br><b>Perso</b></div></div><div class='center' style='font-weight:800;font-size:30px;margin-top:24px;color:#444'>Abonnés · Likes · Vues — rapidement</div></div><div class='center' style='margin-top:40px'><span class='btn' data-at='0.6' style='font-size:54px;padding:24px 44px;text-transform:none'>booster.perso.bf</span></div><div class='center' style='margin-top:34px'><span class='pay' data-at='1.6' style='font-size:30px'>📱 Orange · Moov · MTN · Wave</span></div><div class='center' style='margin-top:30px'><span class='sticker' data-at='0.4' data-rot='-3' style='font-size:40px'>Tu attends… ou tu te lances ?</span></div>"
+  }
+ ],
+ "lines": []
+}

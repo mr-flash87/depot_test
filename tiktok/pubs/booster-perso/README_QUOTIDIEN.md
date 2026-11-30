@@ -34,6 +34,7 @@ Personnages : naïf = assets/avatar_cutout.png (voix David `qGwq3bbZd3aOEpsBcuc6
 12. Paiement local : Orange, Moov, MTN, Wave — pas besoin de carte
 13. 14 pays : tour des drapeaux, « dispo chez toi aussi »
 14. Promo du moment (uniquement si une promotion active existe dans le projet)
+Reste à faire : 10 (compteur avant/après, sans promesse) et 14 (promo, seulement si active). Ensuite, refaire un tour avec de nouveaux formats.
 Formats possibles : sketch à 2 persos, explainer à cartes (1 voix), « POV », top 3, question-réponse.
 Interdit : faux témoignages présentés comme réels, faux avis clients, chiffres inventés.
 
@@ -49,3 +50,5 @@ Interdit : faux témoignages présentés comme réels, faux avis clients, chiffr
 | 2026-11-26 | 9. Artiste : sortir son clip du quartier | Sketch 2 persos, 4 étapes | 2026-11-26/bp_2026-11-26_artiste-clip*.mp4 |
 | 2026-11-27 | 5. Suivi de commande en direct (src/pages/Suivi.tsx vérifié) | POV 1 voix (Hugo), maquette téléphone | 2026-11-27/bp_2026-11-27_pov-suivi*.mp4 |
 | 2026-11-28 | 3. Révélation de prix (prix DB du jour) | Sketch 2 persos, jeu « Devine le prix » | 2026-11-28/bp_2026-11-28_devine-le-prix*.mp4 |
+| 2026-11-29 | 11. Attendre ou te lancer aujourd'hui ? | Explainer 1 voix (Hugo), écran partagé « 2 chemins » | 2026-11-29/bp_2026-11-29_deux-chemins*.mp4 (livrée en retard le 30/11, worker redémarré) |
+| 2026-11-30 | 12. Paiement local (moyens selon le pays, vérifié serviceContent.ts) | Sketch 2 persos, conversation messagerie | 2026-11-30/bp_2026-11-30_paiement-local*.mp4 |
