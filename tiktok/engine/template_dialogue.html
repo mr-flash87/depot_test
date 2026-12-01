@@ -122,7 +122,7 @@ function setup(d){
     el.querySelectorAll('[data-type]').forEach(n=>{n.dataset.full=n.textContent;n.textContent=''});
     host.appendChild(el);
     S.push({s,el,pops:[...el.querySelectorAll('[data-at]')],types:[...el.querySelectorAll('[data-type]')],
-            hls:[...el.querySelectorAll('[data-on]')],strikes:[...el.querySelectorAll('[data-strike]')]});
+            hls:[...el.querySelectorAll('[data-on]')],strikes:[...el.querySelectorAll('[data-strike]')],counts:[...el.querySelectorAll('[data-count]')]});
   });
   let cur=[];
   WORDS.forEach((w,i)=>{cur.push(w);const txt=cur.map(x=>x.text).join(' ');
@@ -140,7 +140,7 @@ function avAt(t){
 
 function render(t){
   // scenes
-  S.forEach(({s,el,pops,types,hls,strikes})=>{
+  S.forEach((sc)=>{const {s,el,pops,types,hls,strikes}=sc;
     if(t<s.start||t>=s.end){el.style.opacity=0;return}
     const outT=E.clamp((t-(s.end-0.18))/0.18), inT=E.clamp((t-s.start)/0.3);
     el.style.opacity=Math.min(1,inT*2)*(1-outT);
@@ -155,6 +155,8 @@ function render(t){
     types.forEach(n=>{const a=s.start+parseFloat(n.dataset.type),d=parseFloat(n.dataset.dur||1.2);
       const k=Math.round(E.clamp((t-a)/d)*n.dataset.full.length);n.textContent=n.dataset.full.slice(0,k)+(k>0&&k<n.dataset.full.length?'|':'')});
     hls.forEach(n=>{const a=s.start+parseFloat(n.dataset.on);n.classList.toggle('on',t>=a)});
+    // data-count="from,to,at,dur" : nombre qui défile (relatif au début de la scène)
+    (sc.counts||[]).forEach(n=>{const [f,to,a,d]=n.dataset.count.split(',').map(Number);const v=f+(to-f)*E.outCubic(E.clamp((t-s.start-a)/(d||1.5)));n.textContent=(n.dataset.suffix?Math.round(v)+n.dataset.suffix:Math.round(v).toLocaleString('fr-FR'))});
     strikes.forEach(n=>{n.style.setProperty('--s',E.outCubic(E.clamp((t-s.start-parseFloat(n.dataset.strike))/0.35)))});
   });
 

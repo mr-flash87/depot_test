@@ -34,7 +34,7 @@ Personnages : naïf = assets/avatar_cutout.png (voix David `qGwq3bbZd3aOEpsBcuc6
 12. Paiement local : Orange, Moov, MTN, Wave — pas besoin de carte
 13. 14 pays : tour des drapeaux, « dispo chez toi aussi »
 14. Promo du moment (uniquement si une promotion active existe dans le projet)
-Reste à faire : 10 (compteur avant/après, sans promesse) et 14 (promo, seulement si active). Ensuite, refaire un tour avec de nouveaux formats.
+Tour 1 terminé le 01/12 (tous les angles faits sauf 14 : aucune promo active). Tour 2 : reprendre les angles dans un nouveau format (micro-trottoir, avant/après écran partagé, top 3, POV, conversation…) et ne faire 14 que si une promo est active dans my_services. Moteur : data-count="de,à,début,durée" (compteur animé) disponible dans template_dialogue.html.
 Formats possibles : sketch à 2 persos, explainer à cartes (1 voix), « POV », top 3, question-réponse.
 Interdit : faux témoignages présentés comme réels, faux avis clients, chiffres inventés.
 
@@ -52,3 +52,4 @@ Interdit : faux témoignages présentés comme réels, faux avis clients, chiffr
 | 2026-11-28 | 3. Révélation de prix (prix DB du jour) | Sketch 2 persos, jeu « Devine le prix » | 2026-11-28/bp_2026-11-28_devine-le-prix*.mp4 |
 | 2026-11-29 | 11. Attendre ou te lancer aujourd'hui ? | Explainer 1 voix (Hugo), écran partagé « 2 chemins » | 2026-11-29/bp_2026-11-29_deux-chemins*.mp4 (livrée en retard le 30/11, worker redémarré) |
 | 2026-11-30 | 12. Paiement local (moyens selon le pays, vérifié serviceContent.ts) | Sketch 2 persos, conversation messagerie | 2026-11-30/bp_2026-11-30_paiement-local*.mp4 |
+| 2026-12-01 | 10. Compteur avant/après (page Suivi, chiffres d'exemple marqués) | Explainer 1 voix (Dave), compteur animé | 2026-12-01/bp_2026-12-01_compteur*.mp4 |

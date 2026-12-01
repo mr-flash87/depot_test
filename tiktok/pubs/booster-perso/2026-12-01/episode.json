@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-01",
+ "format": "dialogue",
+ "template": "template_dialogue.html",
+ "topic": "Angle 10 — Compteur avant/après (page Suivi), sans promesse de résultat",
+ "output": "bp_2026-12-01_compteur.mp4",
+ "voices": {
+  "narrateur": "mQS95w8LbLFsF6QihxDH (Dave)"
+ },
+ "sources": [
+  "DB 01/12/2026 : TikTok Video Vues HQ 200 F/1000, aucune promo ; src/pages/Suivi.tsx : Début / Reçu / Reste / %"
+ ],
+ "css": "#tabs{gap:8px;left:24px;right:24px}#tabs div{font-size:21px;padding:9px 11px;border-width:3px} .row-c{display:flex;align-items:center;gap:20px;background:#fff;border:4px solid #16131C;box-shadow:8px 8px 0 #16131C;padding:12px 18px;margin-bottom:20px} .row-c .n{flex:none;width:64px;height:64px;background:#7C3AED;color:#fff;display:grid;place-items:center;font-weight:900;font-size:30px} .row-c .k{font-weight:900;font-size:30px;text-transform:uppercase;width:210px;flex:none} .chip{display:inline-block;border:3px solid #16131C;padding:6px 12px;font-weight:800;font-size:24px;margin-right:8px;background:#fff} .chip.on{background:#16131C;color:#fff} .url{display:flex;align-items:center;gap:14px;background:#fff;border:4px solid #16131C;box-shadow:8px 8px 0 #16131C;padding:14px 20px;font-weight:800;font-size:34px;margin:22px 0 26px} .url i{font-style:normal} .pay{background:#FFB300;color:#16131C;font-weight:900;font-size:28px;padding:10px 16px;border:3px solid #16131C;text-transform:uppercase} .bar{height:28px;border:4px solid #16131C;background:#fff;margin-top:18px;position:relative} .bar i{position:absolute;left:0;top:0;bottom:0;background:#7C3AED} .live{display:inline-block;background:#FF2D55;color:#fff;font-weight:900;font-size:40px;padding:8px 18px;border:4px solid #16131C} .brand{font-weight:900;font-size:110px;line-height:.95;letter-spacing:-3px;text-transform:uppercase} :root{--blue:#C13BE8;--violet:#8B5CF6;--grey:#6E7290;--line:#20243A}\nhtml,body{background:#14172A;color:#fff} #stage{background-color:#14172A}\n#caps .line{color:#fff} #caps .w{color:#6E7290} #caps .w.said{color:#fff} #caps .w.on{color:#FFC83D}\n.title b,.brand-t b{background:linear-gradient(90deg,#9B3FE6,#E03AD6);-webkit-background-clip:text;background-clip:text;color:transparent}\n.tag{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;border-radius:6px}\n.card,.row-c,.url,.tile{color:#16131C;border-color:#0B0D18}\n.card{box-shadow:12px 12px 0 #9B3FE6;border-radius:18px} .row-c,.url{box-shadow:8px 8px 0 #9B3FE6;border-radius:12px} .tile{box-shadow:8px 8px 0 #9B3FE6;border-radius:14px}\n.row-c .n{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:10px} .chip{border-radius:999px;border-color:#16131C} .chip.on{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;border-color:transparent}\n#tabs div{background:#1E2238;color:#8A8DA8;border-color:#3A3F5C;border-radius:8px} #tabs div.on{background:linear-gradient(90deg,#9B3FE6,#E03AD6);color:#fff;box-shadow:none;border-color:transparent} #tabs div.done{color:#fff}\n.who{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:6px}\n.btn{background:linear-gradient(90deg,#9B3FE6,#E03AD6);box-shadow:0 10px 30px rgba(224,58,214,.45);border-radius:999px}\n.sticker{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-color:#fff;box-shadow:8px 8px 0 #FFC83D;border-radius:12px}\n.think{color:#C13BE8} .bar i{background:linear-gradient(90deg,#9B3FE6,#E03AD6)} .pay{border-radius:999px}\n.logo{display:flex;align-items:center;justify-content:center;gap:22px} .logo .ic2{width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,#6D5BF0,#E03AD6);display:grid;place-items:center;font-size:66px;box-shadow:0 0 0 6px #fff,0 0 0 10px #16131C}\n.brand-t{font-weight:900;font-size:84px;line-height:.92;letter-spacing:-2px;text-transform:uppercase;text-align:left;color:#16131C}\n.badge2{display:inline-block;border:2px solid #3A3F5C;background:#1E2238;color:#fff;border-radius:999px;padding:10px 20px;font-weight:800;font-size:28px} .chip{color:#16131C;background:#fff} .chip.on{color:#fff} #panel{container-type:size;background:radial-gradient(120% 80% at 50% 0%,#2A1F4E 0%,#14172A 60%);border-left:4px solid #9B3FE6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4.5cqw;padding:6cqw;color:#fff}\n#panel .pl{display:flex;align-items:center;gap:3cqw;justify-content:center} #panel .pi{width:16cqw;height:16cqw;border-radius:50%;background:linear-gradient(135deg,#6D5BF0,#E03AD6);display:grid;place-items:center;font-size:9cqw;box-shadow:0 0 0 1cqw #fff}\n#panel .pn{font-weight:900;font-size:11cqw;line-height:.9;text-transform:uppercase;text-align:left;letter-spacing:-.3cqw} #panel .pn b{background:linear-gradient(90deg,#9B3FE6,#E03AD6);-webkit-background-clip:text;background-clip:text;color:transparent}\n#panel .ph{font-weight:900;font-size:8.2cqw;line-height:1.08;text-transform:uppercase} #panel .ph b{color:#FFC83D}\n#panel .pc{display:flex;flex-wrap:wrap;gap:1.6cqw;justify-content:center} #panel .pc span{background:#fff;color:#16131C;border-radius:999px;font-weight:800;font-size:4.6cqw;padding:1.2cqw 3cqw}\n#panel .pb{background:linear-gradient(90deg,#9B3FE6,#E03AD6);border-radius:999px;font-weight:900;font-size:6.4cqw;padding:3.4cqw 6cqw;box-shadow:0 1.5cqw 5cqw rgba(224,58,214,.5)} #panel .pb small{display:block;font-size:4.4cqw;font-weight:700;opacity:.95;text-transform:none}\n#panel .pm{background:#FFB300;color:#16131C;border-radius:999px;font-weight:900;font-size:4.6cqw;padding:1.8cqw 3.6cqw} #panel .pp{font-weight:700;font-size:4.6cqw;color:#C9CBE0} #panel .px{display:none;font-weight:900;font-size:10cqw;line-height:1.05;text-transform:uppercase} #panel .px b{color:#FFC83D} @container (min-aspect-ratio: 1/1){ #panel>*{zoom:.62} #panel{gap:2.6cqh} }\n@container (max-width: 400px){ #panel .ph,#panel .pc,#panel .pp{display:none} #panel{gap:7cqw} #panel .pl{flex-direction:column} #panel .pi{width:40cqw;height:40cqw;font-size:22cqw} #panel .pn{font-size:17cqw;text-align:center} #panel .pb{font-size:10cqw;padding:5cqw 6cqw;border-radius:6cqw} #panel .pb small{font-size:7.4cqw} #panel .pm{font-size:7cqw;border-radius:5cqw;line-height:1.3} #panel .px{display:block} }\n.cnt{font-weight:900;font-size:150px;line-height:1;text-align:center;font-variant-numeric:tabular-nums}\n.cnt small{display:block;font-size:40px;color:#777;text-transform:uppercase;letter-spacing:2px;margin-top:6px}\n.g3b{display:grid;grid-template-columns:1fr 1fr 1fr;text-align:center;gap:10px}.g3b small{display:block;font-weight:800;font-size:26px;color:#777}.g3b span{font-weight:900;font-size:58px;font-variant-numeric:tabular-nums}\n.pct{font-weight:900;font-size:120px;text-align:center;background:linear-gradient(90deg,#10B981,#34D399);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}\n.ex{display:inline-block;background:#FFC83D;color:#16131C;font-weight:900;font-size:22px;padding:4px 12px;border-radius:999px;text-transform:uppercase;letter-spacing:1px}\n",
+ "panel": "<div class='pl'><div class='pi'>🚀</div><div class='pn'>Booster<br><b>Perso</b></div></div><div class='px'>Abonnés<br><b>Likes</b><br>Vues</div><div class='ph'>Boostez vos <b>abonnés</b>, <b>likes</b> et <b>vues</b></div><div class='pc'><span>TikTok</span><span>Facebook</span><span>Instagram</span><span>+7</span></div><div class='pp'>🌍 Dispo dans 14 pays africains</div><div class='pb'>COMMANDER<small>booster.perso.bf</small></div><div class='pm'>📱 Orange · Moov · MTN · Wave</div>",
+ "characters": {
+  "expert": {
+   "img": "assets/perso_bleu_cutout.png",
+   "label": "Booster Perso"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 4.8,
+   "cast": {
+    "expert": {
+     "x": 800,
+     "h": 880
+    }
+   },
+   "html": "<div style='height:110px'></div><span class='tag' data-at='0'>Avant ta commande</span> <span class='ex' data-at='0.2'>exemple</span><div class='card' data-at='0.3' style='margin-top:26px;padding:40px'><div class='cnt'><span data-count='0,312,0.6,1.2'>0</span><small>vues sur ta vidéo</small></div></div><div class='think' data-at='1.0' style='left:120px;top:900px'>👀</div>"
+  },
+  {
+   "start": 4.8,
+   "end": 10.85,
+   "cast": {
+    "expert": {
+     "x": 820,
+     "h": 860
+    }
+   },
+   "html": "<div style='height:110px'></div><span class='tag'>Ta commande</span><div class='card' data-at='0.1' style='margin-top:26px;padding:34px'><div style='font-weight:900;font-size:60px;text-transform:uppercase;text-align:center'>1 000 vues <b>TikTok</b></div><div class='cnt' data-at='2.9' data-anim='pop' style='font-size:110px;margin-top:14px'><b>200 F</b></div><div style='text-align:center;font-weight:700;font-size:24px;color:#777'>Prix affiché sur le site le 01/12/2026</div></div><div class='center' style='margin-top:30px'><span class='pay' data-at='4.9' style='font-size:32px'>📱 Mobile Money</span></div>"
+  },
+  {
+   "start": 10.85,
+   "end": 19.7,
+   "cast": {
+    "expert": {
+     "x": 860,
+     "h": 700,
+     "o": 0.95
+    }
+   },
+   "html": "<div style='height:110px'></div><span class='tag'>Page Suivi · BP-XXXXXXXX</span> <span class='ex'>exemple</span><div class='card' data-at='0.1' style='margin-top:24px;padding:30px'><div style='font-weight:800;font-size:26px;letter-spacing:2px;color:#777'>PROGRESSION DU BOOST</div><div class='g3b' style='margin-top:16px'><div data-at='4.3'><small>⏱ Début</small><span>312</span></div><div data-at='5.5'><small style='color:#10B981'>✓ Reçu</small><span style='color:#10B981' data-count='0,1000,5.6,3.2'>0</span></div><div data-at='6.4'><small style='color:#F97316'>↗ Reste</small><span style='color:#F97316' data-count='1000,0,5.6,3.2'>1000</span></div></div><div class='pct' data-at='7.2' data-count='0,100,5.6,3.2' data-suffix=' %'>0 %</div></div>"
+  },
+  {
+   "start": 19.7,
+   "end": 23.5,
+   "cast": {
+    "expert": {
+     "x": 800,
+     "h": 900
+    }
+   },
+   "html": "<div class='center' style='margin-top:90px'><span class='sticker' data-at='0.05' data-rot='-3' style='font-size:56px'>Pas de promesse magique</span></div><div class='title' data-at='1.4' style='margin-top:50px;text-align:center'>Tu suis ta commande,<br><b>chiffre par chiffre</b> 📊</div>"
+  },
+  {
+   "start": 23.5,
+   "end": 26.9,
+   "cast": {
+    "expert": {
+     "x": 830,
+     "h": 800
+    }
+   },
+   "html": "<div class='card' data-at='0.05' style='margin-top:10px;padding:40px 30px'><div class='logo'><div class='ic2'>🚀</div><div class='brand-t'>Booster<br><b>Perso</b></div></div><div class='center' style='font-weight:800;font-size:30px;margin-top:24px;color:#444'>Abonnés · Likes · Vues — rapidement</div></div><div class='center' style='margin-top:40px'><span class='btn' data-at='0.6' style='font-size:54px;padding:24px 44px;text-transform:none'>booster.perso.bf</span></div><div class='center' style='margin-top:34px'><span class='pay' data-at='1.6' style='font-size:30px'>📱 Orange · Moov · MTN · Wave</span></div>"
+  }
+ ],
+ "lines": []
+}
