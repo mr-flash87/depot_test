@@ -1,5 +1,7 @@
 # Booster Perso — pub quotidienne
 
+> ⏸ ARRÊTÉE le 02/12/2026 à la demande de l'utilisateur : la tâche quotidienne fait désormais Kaïs POS (voir pubs/kaispos/README_QUOTIDIEN.md).
+
 Marque : **Booster Perso** — https://booster.perso.bf (projet Lovable « Boost Social Hub », id `0dab0fcd-a6cf-4bcd-8de3-f560cb2db5d8`, espace « Assane's Lovable »).
 Dossier Drive : « Booster Perso - Pubs » (id `1XU4MiY8W5iROsNOVfYTQOBwVAK5jkvwE`).
 

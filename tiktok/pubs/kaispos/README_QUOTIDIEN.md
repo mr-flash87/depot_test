@@ -1,0 +1,46 @@
+# Kaïs POS — pub quotidienne (remplace Booster Perso depuis le 02/12/2026)
+
+Produit : **Kaïs POS**, logiciel de caisse et de gestion de stock — https://kaispos.pixelpub.online
+Projet Lovable : id `f138ac67-1495-4b3d-9e93-6b2fc8fbee48` (landing : src/routes/index.tsx).
+Dossier Drive : « KAISPOS - Pubs » (id `10SmPtKnJFVlvy0nLUAxjF_U_scoZWvGm`).
+Modèle de référence : `pubs/kaispos/2026-11-25/episode.json` (champ `css` = charte claire/bleue, `panel` = panneau des formats 4:5 / 1:1 / 16:9).
+
+## Faits vérifiés le 25/11/2026 (à re-vérifier dans le projet Lovable avant chaque vidéo)
+- Slogans : « Votre boutique, sous contrôle. » / « Encaissez. Suivez. Contrôlez. »
+- Caisse rapide ; stock en temps réel + alertes avant rupture (chaque vente déduit le stock).
+- Un compte par caissier : aucune vente sans auteur.
+- Journal anti-fraude : annulations motivées, validées par un responsable, chaque action tracée ; prix fixés par le propriétaire.
+- Bénéfices du jour (chiffre d'affaires et marge, par caissier).
+- Rapport quotidien des ventes par email.
+- Licence à vie, paiement unique. Prix en FCFA (ne jamais afficher un prix non vu dans le projet).
+- Essai gratuit 7 jours, sans carte bancaire.
+- Fonctionne sur téléphone, tablette, ordinateur.
+- Paiements encaissés : espèces, Orange Money, Moov Money, carte.
+- Exemples de l'écran d'accueil : « Vente n° 124 · 32 000 F · Orange Money », « Stock bas · Riz 25 kg · 3 restants ».
+- Interdit : chiffres inventés (clients, ventes, gains), faux témoignages présentés comme réels, promesse de « zéro vol » ou de profits.
+
+## Charte
+Fond gris clair #F1F2F6, bleu #2563EB, encre #0F172A ; logo carré bleu + icône boutique + « Kaïs POS ».
+Personnages : patron inquiet = assets/avatar_cutout.png (voix David `qGwq3bbZd3aOEpsBcuc6`), ami patron / expert = assets/perso_bleu_cutout.png (voix Dave `mQS95w8LbLFsF6QihxDH`), narrateur explainer : Hugo `3Tp5mYhT9wrfnry9pzvV`. eleven_v4, 1 prise par réplique, jamais relancer.
+
+## Banque d'angles (un différent chaque jour, re-vérifier le fait concerné)
+1. Deux patrons : « mes employés me volent ? » (fait le 25/11)
+2. Rupture surprise : le client vient, le produit n'est plus là → alerte avant rupture
+3. « Qui a fait cette vente ? » → un compte par caissier
+4. Annulations louches → journal anti-fraude, validation par un responsable
+5. Combien j'ai gagné aujourd'hui ? → bénéfices du jour, marge par caissier
+6. Patron en voyage / au marché → rapport quotidien par email
+7. Abonnement mensuel vs licence à vie, paiement unique
+8. Essai gratuit 7 jours sans carte : « teste avant de payer »
+9. Le cahier vs Kaïs POS (avant/après en écran partagé)
+10. Téléphone, tablette ou ordinateur : pas besoin de matériel cher
+11. Espèces, Orange Money, Moov Money, carte : tout dans la même caisse
+12. Prix fixés par le propriétaire : le caissier ne change pas les prix
+13. POV : fin de journée du commerçant (caisse qui ne tombe pas juste → avec Kaïs POS)
+14. Top 3 signes que ta boutique a besoin d'un logiciel de caisse
+Formats : sketch 2 patrons, explainer 1 voix, POV téléphone, conversation messagerie, micro-trottoir joué (mention « sketch »), top 3, écran partagé, compteur animé (data-count).
+
+## Journal
+| Date | Angle | Format | Fichier |
+|------|-------|--------|---------|
+| 2026-11-25 | 1. Deux patrons (vols supposés, ruptures, cahier disparu) | Sketch 2 persos natif | 2026-11-25/kaispos_2026-11-25_deux-patrons*.mp4 |
