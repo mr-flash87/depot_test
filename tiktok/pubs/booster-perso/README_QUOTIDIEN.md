@@ -53,3 +53,4 @@ Interdit : faux témoignages présentés comme réels, faux avis clients, chiffr
 | 2026-11-29 | 11. Attendre ou te lancer aujourd'hui ? | Explainer 1 voix (Hugo), écran partagé « 2 chemins » | 2026-11-29/bp_2026-11-29_deux-chemins*.mp4 (livrée en retard le 30/11, worker redémarré) |
 | 2026-11-30 | 12. Paiement local (moyens selon le pays, vérifié serviceContent.ts) | Sketch 2 persos, conversation messagerie | 2026-11-30/bp_2026-11-30_paiement-local*.mp4 |
 | 2026-12-01 | 10. Compteur avant/après (page Suivi, chiffres d'exemple marqués) | Explainer 1 voix (Dave), compteur animé | 2026-12-01/bp_2026-12-01_compteur*.mp4 |
+| 2026-12-02 | Tour 2 · 6. Parrainage (2 %, retrait dès 500 FCFA, revérifié) | Micro-trottoir joué (mention « sketch »), 2 persos | 2026-12-02/bp_2026-12-02_micro-trottoir-parrainage*.mp4 |

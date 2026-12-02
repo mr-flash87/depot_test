@@ -1,0 +1,44 @@
+[
+ {
+  "who": "expert",
+  "start": 0.25,
+  "end": 4.168,
+  "text": "Question du jour ! Tu savais qu'on peut gagner de l'argent juste en partageant un lien ?"
+ },
+ {
+  "who": "naif",
+  "start": 4.448,
+  "end": 6.411,
+  "text": "Hein ? C'est encore une arnaque, ça."
+ },
+ {
+  "who": "expert",
+  "start": 6.691,
+  "end": 12.92,
+  "text": "Non, c'est le parrainage Booster Perso. Tu partages ton lien, et tu gagnes 2 % sur chaque commande payée avec."
+ },
+ {
+  "who": "naif",
+  "start": 13.2,
+  "end": 14.259,
+  "text": "Et je retire comment ?"
+ },
+ {
+  "who": "expert",
+  "start": 14.539,
+  "end": 17.158,
+  "text": "Par Mobile Money, dès 500 francs CFA."
+ },
+ {
+  "who": "naif",
+  "start": 17.438,
+  "end": 20.363,
+  "text": "Attends… je l'envoie dans tous mes groupes WhatsApp, là !"
+ },
+ {
+  "who": "expert",
+  "start": 20.643,
+  "end": 25.704,
+  "text": "Va sur booster.perso.bf, page parrainage. Le lien est à l'écran."
+ }
+]
