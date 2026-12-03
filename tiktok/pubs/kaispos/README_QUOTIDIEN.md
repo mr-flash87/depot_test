@@ -44,3 +44,4 @@ Formats : sketch 2 patrons, explainer 1 voix, POV téléphone, conversation mess
 | Date | Angle | Format | Fichier |
 |------|-------|--------|---------|
 | 2026-11-25 | 1. Deux patrons (vols supposés, ruptures, cahier disparu) | Sketch 2 persos natif | 2026-11-25/kaispos_2026-11-25_deux-patrons*.mp4 |
+| 2026-12-03 | 2. Rupture surprise → alertes avant la rupture | POV 1 voix (Hugo), écrans Kaïs POS | 2026-12-03/kaispos_2026-12-03_pov-rupture*.mp4 |

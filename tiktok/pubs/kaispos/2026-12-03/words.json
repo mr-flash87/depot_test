@@ -1,0 +1,442 @@
+[
+{
+"text": "POV :",
+"start": 0.08,
+"end": 1.173
+},
+{
+"text": "tu",
+"start": 1.227,
+"end": 1.28
+},
+{
+"text": "tiens",
+"start": 1.36,
+"end": 1.52
+},
+{
+"text": "une",
+"start": 1.56,
+"end": 1.6
+},
+{
+"text": "boutique…",
+"start": 1.68,
+"end": 2.24
+},
+{
+"text": "et",
+"start": 2.56,
+"end": 2.64
+},
+{
+"text": "trois",
+"start": 2.72,
+"end": 2.88
+},
+{
+"text": "fois",
+"start": 2.96,
+"end": 3.12
+},
+{
+"text": "par",
+"start": 3.2,
+"end": 3.28
+},
+{
+"text": "jour,",
+"start": 3.36,
+"end": 3.68
+},
+{
+"text": "tu",
+"start": 3.76,
+"end": 3.84
+},
+{
+"text": "dis",
+"start": 3.92,
+"end": 4.0
+},
+{
+"text": "à",
+"start": 4.027,
+"end": 4.053
+},
+{
+"text": "un",
+"start": 4.08,
+"end": 4.12
+},
+{
+"text": "client :",
+"start": 4.16,
+"end": 4.976
+},
+{
+"text": "«",
+"start": 4.992,
+"end": 5.008
+},
+{
+"text": "Désolé,",
+"start": 5.024,
+"end": 5.6
+},
+{
+"text": "y'en",
+"start": 5.64,
+"end": 5.76
+},
+{
+"text": "a",
+"start": 5.84,
+"end": 5.92
+},
+{
+"text": "plus.",
+"start": 6.04,
+"end": 6.24
+},
+{
+"text": "»",
+"start": 6.64,
+"end": 6.667
+},
+{
+"text": "Le",
+"start": 6.693,
+"end": 6.72
+},
+{
+"text": "client",
+"start": 6.8,
+"end": 7.04
+},
+{
+"text": "repart…",
+"start": 7.12,
+"end": 7.92
+},
+{
+"text": "et",
+"start": 7.96,
+"end": 8.0
+},
+{
+"text": "il",
+"start": 8.08,
+"end": 8.16
+},
+{
+"text": "va",
+"start": 8.2,
+"end": 8.24
+},
+{
+"text": "acheter",
+"start": 8.32,
+"end": 8.56
+},
+{
+"text": "chez",
+"start": 8.6,
+"end": 8.64
+},
+{
+"text": "le",
+"start": 8.68,
+"end": 8.72
+},
+{
+"text": "voisin.",
+"start": 8.76,
+"end": 9.12
+},
+{
+"text": "Avec",
+"start": 9.587,
+"end": 9.76
+},
+{
+"text": "Kaïs",
+"start": 9.84,
+"end": 10.08
+},
+{
+"text": "POS,",
+"start": 10.12,
+"end": 10.8
+},
+{
+"text": "chaque",
+"start": 10.88,
+"end": 11.04
+},
+{
+"text": "vente",
+"start": 11.12,
+"end": 11.36
+},
+{
+"text": "déduit",
+"start": 11.44,
+"end": 11.68
+},
+{
+"text": "le",
+"start": 11.72,
+"end": 11.76
+},
+{
+"text": "stock",
+"start": 11.84,
+"end": 12.08
+},
+{
+"text": "automatiquement.",
+"start": 12.24,
+"end": 13.12
+},
+{
+"text": "Et",
+"start": 13.16,
+"end": 13.2
+},
+{
+"text": "avant",
+"start": 13.24,
+"end": 13.36
+},
+{
+"text": "la",
+"start": 13.44,
+"end": 13.48
+},
+{
+"text": "rupture,",
+"start": 13.52,
+"end": 14.08
+},
+{
+"text": "tu",
+"start": 14.12,
+"end": 14.16
+},
+{
+"text": "as",
+"start": 14.2,
+"end": 14.24
+},
+{
+"text": "une",
+"start": 14.32,
+"end": 14.4
+},
+{
+"text": "alerte :",
+"start": 14.56,
+"end": 15.04
+},
+{
+"text": "tu",
+"start": 15.12,
+"end": 15.2
+},
+{
+"text": "sais",
+"start": 15.24,
+"end": 15.36
+},
+{
+"text": "quoi",
+"start": 15.44,
+"end": 15.52
+},
+{
+"text": "racheter",
+"start": 15.573,
+"end": 16.0
+},
+{
+"text": "avant",
+"start": 16.08,
+"end": 16.32
+},
+{
+"text": "que",
+"start": 16.36,
+"end": 16.4
+},
+{
+"text": "l'étagère",
+"start": 16.44,
+"end": 16.8
+},
+{
+"text": "soit",
+"start": 16.84,
+"end": 17.04
+},
+{
+"text": "vide.",
+"start": 17.16,
+"end": 17.52
+},
+{
+"text": "Sur",
+"start": 17.6,
+"end": 17.68
+},
+{
+"text": "ton",
+"start": 17.76,
+"end": 17.84
+},
+{
+"text": "tableau",
+"start": 17.92,
+"end": 18.08
+},
+{
+"text": "de",
+"start": 18.12,
+"end": 18.16
+},
+{
+"text": "bord,",
+"start": 18.24,
+"end": 18.56
+},
+{
+"text": "tu",
+"start": 18.6,
+"end": 18.64
+},
+{
+"text": "vois",
+"start": 18.72,
+"end": 18.96
+},
+{
+"text": "d'un",
+"start": 19.013,
+"end": 19.12
+},
+{
+"text": "coup",
+"start": 19.173,
+"end": 19.28
+},
+{
+"text": "d'œil",
+"start": 19.307,
+"end": 19.44
+},
+{
+"text": "ce",
+"start": 19.52,
+"end": 19.6
+},
+{
+"text": "qui",
+"start": 19.64,
+"end": 19.68
+},
+{
+"text": "manque.",
+"start": 19.76,
+"end": 20.32
+},
+{
+"text": "Kaïs",
+"start": 20.36,
+"end": 20.56
+},
+{
+"text": "POS :",
+"start": 20.64,
+"end": 21.413
+},
+{
+"text": "ta",
+"start": 21.467,
+"end": 21.52
+},
+{
+"text": "boutique,",
+"start": 21.64,
+"end": 22.16
+},
+{
+"text": "sous",
+"start": 22.2,
+"end": 22.32
+},
+{
+"text": "contrôle.",
+"start": 22.44,
+"end": 23.04
+},
+{
+"text": "Essai",
+"start": 23.12,
+"end": 23.28
+},
+{
+"text": "gratuit",
+"start": 23.32,
+"end": 23.68
+},
+{
+"text": "sept",
+"start": 23.72,
+"end": 23.84
+},
+{
+"text": "jours,",
+"start": 23.92,
+"end": 24.4
+},
+{
+"text": "sans",
+"start": 24.48,
+"end": 24.56
+},
+{
+"text": "carte",
+"start": 24.64,
+"end": 24.8
+},
+{
+"text": "bancaire.",
+"start": 24.88,
+"end": 25.52
+},
+{
+"text": "Le",
+"start": 25.56,
+"end": 25.6
+},
+{
+"text": "lien",
+"start": 25.68,
+"end": 25.76
+},
+{
+"text": "est",
+"start": 25.84,
+"end": 25.92
+},
+{
+"text": "à",
+"start": 25.947,
+"end": 25.973
+},
+{
+"text": "l'écran.",
+"start": 26.0,
+"end": 26.56
+}
+]
