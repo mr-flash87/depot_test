@@ -1,0 +1,22 @@
+KAÏS POS — Pub du 04/12/2026 · Angle 3 : « Qui a fait cette vente ? » — un compte par caissier (conversation messagerie, mention « sketch »)
+Version courte : le quota ElevenLabs était épuisé, la fin (annulations, essai) est en texte à l'écran.
+Faits vérifiés le 04/12/2026 (src/routes/index.tsx) : un compte par caissier, aucune vente sans auteur ; CA et marge par caissier ; prix fixés par le propriétaire ; annulations validées par un responsable, tout est journalisé ; essai gratuit sans carte. « Vente n° 124 · 32 000 F » = exemple du site.
+
+=== Légende TikTok / Reels (5 hashtags max) ===
+La caisse ne tombe pas juste et tous tes caissiers disent « c'est pas moi » ? 🙄 Avec Kaïs POS : un compte par caissier, aucune vente sans auteur 👤 Essai gratuit 7 jours 👉 kaispos.pixelpub.online
+#commerce #boutique #caissier #logicieldecaisse #kaispos
+
+=== Facebook Ads ===
+Texte principal :
+« Hier, la caisse ne tombait pas juste… et mes 3 caissiers disent tous : C'est pas moi. » 🙄
+Avec Kaïs POS, fini le cahier partagé :
+👤 Un compte par caissier : aucune vente sans auteur
+📊 Tu vois qui a encaissé quoi, et le chiffre d'affaires de chacun
+🔒 Les annulations exigent un responsable, chaque action est tracée
+💰 C'est toi qui fixes les prix
+🎁 Essai gratuit 7 jours, sans carte bancaire.
+
+Titre (≤ 40 caractères) : Fini le « c'est pas moi » 👤
+Description : Un compte par caissier · Essai gratuit 7 jours
+Bouton conseillé : S'inscrire (ou « En savoir plus »)
+Lien : https://kaispos.pixelpub.online

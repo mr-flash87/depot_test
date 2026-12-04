@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-04",
+ "format": "dialogue",
+ "template": "template_dialogue.html",
+ "topic": "Angle 3 — « Qui a fait cette vente ? » : un compte par caissier (conversation messagerie, sketch) — version courte (quota ElevenLabs épuisé)",
+ "output": "kaispos_2026-12-04_qui-a-vendu.mp4",
+ "voices": {
+  "naif": "qGwq3bbZd3aOEpsBcuc6 (David)",
+  "expert": "mQS95w8LbLFsF6QihxDH (Dave)"
+ },
+ "sources": [
+  "Lovable Kaïs POS 04/12/2026 src/routes/index.tsx : « Un compte par caissier — aucune vente sans auteur », « Bénéfices du jour — CA et marge par caissier », FAQ « prix fixés par le propriétaire, annulations exigent un responsable, tout est journalisé », « Vente n° 124 · 32 000 F » (exemple landing), essai gratuit sans carte"
+ ],
+ "css": ":root{--bg:#F1F2F6;--ink:#0F172A;--blue:#2563EB;--violet:#60A5FA;--grey:#A0A8B8;--line:#DDE1EA}\nhtml,body{background:#F1F2F6} #stage{background-color:#F1F2F6}\n.tag{border-radius:8px} .card{border-radius:18px} .item{border-radius:14px} .btn{border-radius:999px} .sticker{border-radius:12px} #tabs div{border-radius:8px} .who{border-radius:6px}\n#tabs{gap:8px;left:24px;right:24px}#tabs div{font-size:22px;padding:9px 11px;border-width:3px}\n.logo{display:flex;align-items:center;justify-content:center;gap:22px} .logo .ic2{width:120px;height:120px;border-radius:28px;background:#2563EB;display:grid;place-items:center;box-shadow:8px 8px 0 #0F172A} .logo .ic2 svg{width:70px;height:70px;color:#fff;stroke:#fff}\n.brand-t{font-weight:900;font-size:92px;line-height:.92;letter-spacing:-2px;text-align:left;color:#0F172A} .brand-t b{color:#2563EB}\n.mock{background:#fff;border:4px solid #0F172A;border-radius:16px;box-shadow:8px 8px 0 #2563EB;padding:16px 22px;font-weight:800;font-size:30px;color:#0F172A;display:flex;align-items:center;gap:16px;margin-top:18px}\n.mock .dot{width:20px;height:20px;border-radius:50%;flex:none} .mock small{display:block;font-weight:600;font-size:24px;color:#5B6478}\n.red{color:#DC2626} .stampk{display:inline-block;border:6px solid #DC2626;color:#DC2626;font-weight:900;font-size:64px;padding:6px 22px;text-transform:uppercase;border-radius:10px;background:rgba(255,255,255,.85)}\n.cahier{width:430px;height:300px;background:#FFF8E1;border:5px solid #0F172A;border-radius:12px;box-shadow:10px 10px 0 #0F172A;margin:30px auto 0;padding:26px 30px;font-family:inherit;position:relative}\n.cahier .l{height:4px;background:#C9B98A;margin:30px 0}.cahier .h{font-weight:900;font-size:38px;color:#0F172A}\n#panel{container-type:size;background:#F1F2F6;border-left:5px solid #0F172A;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4.5cqw;padding:6cqw;color:#0F172A}\n#panel .pl{display:flex;align-items:center;gap:3cqw;justify-content:center} #panel .pi{width:16cqw;height:16cqw;border-radius:4cqw;background:#2563EB;display:grid;place-items:center;box-shadow:1.2cqw 1.2cqw 0 #0F172A} #panel .pi svg{width:10cqw;height:10cqw;stroke:#fff;color:#fff}\n#panel .pn{font-weight:900;font-size:12cqw;line-height:.9;text-align:left;letter-spacing:-.3cqw} #panel .pn b{color:#2563EB}\n#panel .ph{font-weight:900;font-size:8cqw;line-height:1.08;text-transform:uppercase} #panel .ph b{color:#2563EB}\n#panel .pc{display:flex;flex-direction:column;gap:1.8cqw;align-items:stretch;width:100%} #panel .pc span{background:#fff;border:.7cqw solid #0F172A;border-radius:2.4cqw;font-weight:800;font-size:4.8cqw;padding:1.8cqw 3cqw;text-align:left}\n#panel .pb{background:#2563EB;color:#fff;border-radius:999px;font-weight:900;font-size:6.4cqw;padding:3.4cqw 6cqw;box-shadow:1.2cqw 1.2cqw 0 #0F172A} #panel .pb small{display:block;font-size:4.2cqw;font-weight:700;text-transform:none}\n#panel .pm{font-weight:700;font-size:4.4cqw;color:#5B6478} #panel .px{display:none;font-weight:900;font-size:10cqw;line-height:1.05;text-transform:uppercase} #panel .px b{color:#2563EB}\n@container (min-aspect-ratio: 1/1){ #panel>*{zoom:.6} #panel{gap:2.4cqh} }\n@container (max-width: 400px){ #panel .ph,#panel .pc,#panel .pm{display:none} #panel{gap:7cqw} #panel .pl{flex-direction:column} #panel .pi{width:40cqw;height:40cqw;border-radius:9cqw} #panel .pi span{font-size:22cqw!important} #panel .pn{font-size:18cqw;text-align:center} #panel .pb{font-size:9.5cqw;padding:5cqw 5cqw;border-radius:6cqw} #panel .pb small{font-size:6.6cqw} #panel .px{display:block} }\n.chat .body{display:flex;flex-direction:column;gap:14px}.chat .rep,.chat .bub{font-size:34px}\n.disc{display:inline-block;border:2px solid #94A3B8;color:#475569;border-radius:999px;padding:4px 14px;font-weight:800;font-size:22px;letter-spacing:1px;text-transform:uppercase}\n.screen{background:#fff;border:6px solid #0F172A;border-radius:32px;box-shadow:12px 12px 0 #2563EB;padding:22px 26px;margin-top:22px}\n.row2{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:30px;padding:12px 0;border-bottom:2px dashed #E5E7EB;color:#0F172A}\n.ex{display:inline-block;background:#FDE68A;color:#0F172A;font-weight:900;font-size:20px;padding:3px 10px;border-radius:999px;text-transform:uppercase}\n.ok3{display:flex;flex-direction:column;gap:12px;margin-top:20px}.ok3 div{background:#fff;border:4px solid #0F172A;border-radius:16px;padding:14px 20px;font-weight:900;font-size:32px;color:#0F172A;box-shadow:6px 6px 0 #2563EB}\n",
+ "panel": "<div class='pl'><div class='pi'><span style='font-size:9cqw'>🏪</span></div><div class='pn'>Kaïs<br><b>POS</b></div></div><div class='px'>Caisse<br><b>Stock</b><br>Contrôle</div><div class='ph'>Votre boutique, <b>sous contrôle</b></div><div class='pc'><span>📦 Stock en temps réel + alertes</span><span>👤 Un compte par caissier</span><span>🛡️ Chaque annulation tracée</span><span>📈 Bénéfices du jour</span></div><div class='pb'>ESSAI GRATUIT 7 JOURS<small>kaispos.pixelpub.online</small></div><div class='pm'>Sans carte bancaire · Licence à vie</div>",
+ "characters": {
+  "naif": {
+   "img": "assets/avatar_cutout.png",
+   "label": "Le patron"
+  },
+  "expert": {
+   "img": "assets/perso_bleu_cutout.png",
+   "label": "Son pote patron"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 5.15,
+   "cast": {
+    "naif": {
+     "x": 300,
+     "h": 860
+    },
+    "expert": {
+     "x": 820,
+     "h": 820,
+     "o": 0.9
+    }
+   },
+   "html": "<span class='disc'>Sketch</span><div class='card chat' data-at='0.05' style='margin-top:18px'><div class='hd'><span class='ic' style='width:44px'><i data-icon='comment'></i></span>Mon pote · patron 💬</div><div class='body'><div class='bub' data-at='0.4' data-anim='drop'>La caisse ne tombait pas juste hier 😤</div><div class='bub' data-at='2.6' data-anim='drop'>Mes 3 caissiers : « C'est pas moi » 🙄</div></div></div>"
+  },
+  {
+   "start": 5.15,
+   "end": 11.2,
+   "cast": {
+    "naif": {
+     "x": 260,
+     "h": 760,
+     "o": 0.9
+    },
+    "expert": {
+     "x": 820,
+     "h": 880
+    }
+   },
+   "html": "<div class='card chat' data-at='0.05' style='margin-top:18px'><div class='hd'><span class='ic' style='width:44px'><i data-icon='comment'></i></span>Mon pote · patron 💬</div><div class='body'><div class='rep' data-at='0.3' data-anim='slide'>Normal : le même cahier pour tous 📒</div><div class='rep' data-at='2.9' data-anim='slide'>Avec <b>Kaïs POS</b> : 1 compte par caissier 👤</div></div></div>"
+  },
+  {
+   "start": 11.2,
+   "end": 17.6,
+   "cast": {
+    "naif": {
+     "x": 200,
+     "h": 600,
+     "o": 0.9
+    },
+    "expert": {
+     "x": 850,
+     "h": 760
+    }
+   },
+   "html": "<div class='card chat' data-at='0.05' style='margin-top:18px'><div class='hd'><span class='ic' style='width:44px'><i data-icon='comment'></i></span>Mon pote · patron 💬</div><div class='body'><div class='bub' data-at='0.1' data-anim='drop'>Et ça change quoi ?</div></div></div><div class='screen' data-at='1.4'><div style='display:flex;justify-content:space-between;align-items:center'><span style='font-weight:800;font-size:24px;letter-spacing:2px;color:#64748B'>VENTES · PAR CAISSIER</span><span class='ex'>exemple</span></div><div class='row2' data-at='1.6' data-anim='slide'><span>👤 Caissier 1</span><span>Vente n° 124 · 32 000 F</span></div><div class='row2' data-at='3.4' data-anim='slide'><span>👤 Caissier 2</span><span style='color:#2563EB'>CA du jour ✓</span></div><div class='row2' data-at='4.0' data-anim='slide' style='border:0'><span>👤 Caissier 3</span><span style='color:#2563EB'>CA du jour ✓</span></div></div><div class='center' style='margin-top:20px'><span class='sticker' data-at='2.3' data-rot='-3'>Aucune vente sans auteur</span></div>"
+  },
+  {
+   "start": 17.6,
+   "end": 24.8,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 620,
+     "o": 0.95
+    },
+    "expert": {
+     "x": 830,
+     "h": 700
+    }
+   },
+   "html": "<span class='tag' data-at='0'>Et les annulations ?</span><div class='ok3'><div data-at='0.3' data-anim='slide'>🔒 Validées par un responsable</div><div data-at='1.1' data-anim='slide'>📝 Chaque action tracée</div><div data-at='1.9' data-anim='slide'>💰 Prix fixés par le propriétaire</div></div><div class='center' style='margin-top:26px'><span class='sticker' data-at='3.0' data-rot='-3'>Essai gratuit 7 jours</span></div><div class='center' style='margin-top:20px'><span class='btn' data-at='3.6' style='font-size:38px;padding:18px 32px;text-transform:none'>kaispos.pixelpub.online</span></div>"
+  }
+ ],
+ "lines": [
+  {
+   "who": "naif",
+   "start": 0.25,
+   "end": 5.021,
+   "text": "Frérot, hier la caisse ne tombait pas juste. Et mes trois caissiers disent tous : « C'est pas moi. »"
+  },
+  {
+   "who": "expert",
+   "start": 5.301,
+   "end": 11.053,
+   "text": "Normal, ils notent tous dans le même cahier. Avec Kaïs POS, chaque caissier a son propre compte."
+  },
+  {
+   "who": "naif",
+   "start": 11.333,
+   "end": 12.239,
+   "text": "Et ça change quoi ?"
+  },
+  {
+   "who": "expert",
+   "start": 12.519,
+   "end": 17.402,
+   "text": "Aucune vente sans auteur. Tu vois qui a encaissé quoi, et le chiffre d'affaires de chacun."
+  }
+ ]
+}

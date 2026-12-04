@@ -1,0 +1,26 @@
+[
+ {
+  "who": "naif",
+  "start": 0.25,
+  "end": 5.021,
+  "text": "Frérot, hier la caisse ne tombait pas juste. Et mes trois caissiers disent tous : « C'est pas moi. »"
+ },
+ {
+  "who": "expert",
+  "start": 5.301,
+  "end": 11.053,
+  "text": "Normal, ils notent tous dans le même cahier. Avec Kaïs POS, chaque caissier a son propre compte."
+ },
+ {
+  "who": "naif",
+  "start": 11.333,
+  "end": 12.239,
+  "text": "Et ça change quoi ?"
+ },
+ {
+  "who": "expert",
+  "start": 12.519,
+  "end": 17.402,
+  "text": "Aucune vente sans auteur. Tu vois qui a encaissé quoi, et le chiffre d'affaires de chacun."
+ }
+]
