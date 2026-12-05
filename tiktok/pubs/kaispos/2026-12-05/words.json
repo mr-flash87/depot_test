@@ -1,0 +1,517 @@
+[
+{
+"text": "À",
+"start": 0.08,
+"end": 0.12
+},
+{
+"text": "gauche,",
+"start": 0.16,
+"end": 0.6
+},
+{
+"text": "le",
+"start": 0.72,
+"end": 0.8
+},
+{
+"text": "cahier.",
+"start": 0.84,
+"end": 1.36
+},
+{
+"text": "À",
+"start": 1.52,
+"end": 1.6
+},
+{
+"text": "droite,",
+"start": 1.68,
+"end": 2.16
+},
+{
+"text": "Kaïs",
+"start": 2.32,
+"end": 2.64
+},
+{
+"text": "POS.",
+"start": 2.68,
+"end": 3.52
+},
+{
+"text": "Le",
+"start": 3.84,
+"end": 3.88
+},
+{
+"text": "cahier :",
+"start": 3.92,
+"end": 4.613
+},
+{
+"text": "tu",
+"start": 4.667,
+"end": 4.72
+},
+{
+"text": "notes",
+"start": 4.84,
+"end": 4.96
+},
+{
+"text": "les",
+"start": 5.0,
+"end": 5.04
+},
+{
+"text": "ventes",
+"start": 5.12,
+"end": 5.24
+},
+{
+"text": "à",
+"start": 5.28,
+"end": 5.333
+},
+{
+"text": "la",
+"start": 5.387,
+"end": 5.44
+},
+{
+"text": "main…",
+"start": 5.56,
+"end": 6.0
+},
+{
+"text": "quand",
+"start": 6.04,
+"end": 6.16
+},
+{
+"text": "tu",
+"start": 6.2,
+"end": 6.24
+},
+{
+"text": "as",
+"start": 6.28,
+"end": 6.32
+},
+{
+"text": "le",
+"start": 6.36,
+"end": 6.4
+},
+{
+"text": "temps.",
+"start": 6.48,
+"end": 7.12
+},
+{
+"text": "Kaïs",
+"start": 7.2,
+"end": 7.44
+},
+{
+"text": "POS :",
+"start": 7.52,
+"end": 8.453
+},
+{
+"text": "chaque",
+"start": 8.507,
+"end": 8.64
+},
+{
+"text": "vente",
+"start": 8.72,
+"end": 8.933
+},
+{
+"text": "est",
+"start": 8.987,
+"end": 9.04
+},
+{
+"text": "enregistrée",
+"start": 9.08,
+"end": 9.6
+},
+{
+"text": "à",
+"start": 9.64,
+"end": 9.68
+},
+{
+"text": "la",
+"start": 9.72,
+"end": 9.76
+},
+{
+"text": "caisse,",
+"start": 9.84,
+"end": 10.32
+},
+{
+"text": "avec",
+"start": 10.44,
+"end": 10.56
+},
+{
+"text": "le",
+"start": 10.6,
+"end": 10.64
+},
+{
+"text": "reçu.",
+"start": 10.72,
+"end": 11.44
+},
+{
+"text": "Le",
+"start": 11.48,
+"end": 11.52
+},
+{
+"text": "cahier :",
+"start": 11.6,
+"end": 12.267
+},
+{
+"text": "pour",
+"start": 12.293,
+"end": 12.32
+},
+{
+"text": "savoir",
+"start": 12.4,
+"end": 12.64
+},
+{
+"text": "ce",
+"start": 12.68,
+"end": 12.72
+},
+{
+"text": "qui",
+"start": 12.8,
+"end": 12.88
+},
+{
+"text": "reste,",
+"start": 12.96,
+"end": 13.44
+},
+{
+"text": "tu",
+"start": 13.52,
+"end": 13.6
+},
+{
+"text": "comptes",
+"start": 13.64,
+"end": 13.813
+},
+{
+"text": "les",
+"start": 13.867,
+"end": 13.92
+},
+{
+"text": "cartons.",
+"start": 14.04,
+"end": 14.64
+},
+{
+"text": "Kaïs",
+"start": 14.72,
+"end": 14.96
+},
+{
+"text": "POS :",
+"start": 15.04,
+"end": 15.973
+},
+{
+"text": "chaque",
+"start": 16.027,
+"end": 16.16
+},
+{
+"text": "vente",
+"start": 16.24,
+"end": 16.56
+},
+{
+"text": "déduit",
+"start": 16.64,
+"end": 16.88
+},
+{
+"text": "le",
+"start": 16.92,
+"end": 16.96
+},
+{
+"text": "stock,",
+"start": 17.04,
+"end": 17.52
+},
+{
+"text": "avec",
+"start": 17.64,
+"end": 17.76
+},
+{
+"text": "une",
+"start": 17.8,
+"end": 17.84
+},
+{
+"text": "alerte",
+"start": 17.92,
+"end": 18.32
+},
+{
+"text": "avant",
+"start": 18.4,
+"end": 18.56
+},
+{
+"text": "la",
+"start": 18.6,
+"end": 18.64
+},
+{
+"text": "rupture.",
+"start": 18.76,
+"end": 19.52
+},
+{
+"text": "Le",
+"start": 19.56,
+"end": 19.6
+},
+{
+"text": "cahier :",
+"start": 19.68,
+"end": 20.347
+},
+{
+"text": "à",
+"start": 20.373,
+"end": 20.4
+},
+{
+"text": "la",
+"start": 20.44,
+"end": 20.48
+},
+{
+"text": "fin",
+"start": 20.56,
+"end": 20.64
+},
+{
+"text": "du",
+"start": 20.72,
+"end": 20.8
+},
+{
+"text": "mois,",
+"start": 20.84,
+"end": 21.2
+},
+{
+"text": "tu",
+"start": 21.28,
+"end": 21.36
+},
+{
+"text": "fais",
+"start": 21.387,
+"end": 21.44
+},
+{
+"text": "les",
+"start": 21.52,
+"end": 21.6
+},
+{
+"text": "calculs.",
+"start": 21.8,
+"end": 22.4
+},
+{
+"text": "Kaïs",
+"start": 22.48,
+"end": 22.72
+},
+{
+"text": "POS :",
+"start": 22.8,
+"end": 23.627
+},
+{
+"text": "ton",
+"start": 23.653,
+"end": 23.68
+},
+{
+"text": "chiffre",
+"start": 23.76,
+"end": 24.0
+},
+{
+"text": "d'affaires",
+"start": 24.08,
+"end": 24.56
+},
+{
+"text": "et",
+"start": 24.6,
+"end": 24.64
+},
+{
+"text": "ta",
+"start": 24.72,
+"end": 24.8
+},
+{
+"text": "marge",
+"start": 24.88,
+"end": 25.04
+},
+{
+"text": "du",
+"start": 25.08,
+"end": 25.12
+},
+{
+"text": "jour,",
+"start": 25.2,
+"end": 25.68
+},
+{
+"text": "déjà",
+"start": 25.76,
+"end": 26.0
+},
+{
+"text": "calculés.",
+"start": 26.16,
+"end": 26.72
+},
+{
+"text": "Le",
+"start": 26.857,
+"end": 26.88
+},
+{
+"text": "cahier",
+"start": 26.96,
+"end": 27.2
+},
+{
+"text": "peut",
+"start": 27.24,
+"end": 27.36
+},
+{
+"text": "se",
+"start": 27.44,
+"end": 27.52
+},
+{
+"text": "perdre.",
+"start": 27.6,
+"end": 28.08
+},
+{
+"text": "Ta",
+"start": 28.16,
+"end": 28.24
+},
+{
+"text": "boutique,",
+"start": 28.32,
+"end": 28.8
+},
+{
+"text": "elle,",
+"start": 28.92,
+"end": 29.2
+},
+{
+"text": "reste",
+"start": 29.28,
+"end": 29.6
+},
+{
+"text": "sous",
+"start": 29.627,
+"end": 29.68
+},
+{
+"text": "contrôle.",
+"start": 29.76,
+"end": 30.48
+},
+{
+"text": "Kaïs",
+"start": 30.56,
+"end": 30.8
+},
+{
+"text": "POS :",
+"start": 30.88,
+"end": 31.733
+},
+{
+"text": "essai",
+"start": 31.787,
+"end": 31.92
+},
+{
+"text": "gratuit",
+"start": 31.96,
+"end": 32.32
+},
+{
+"text": "sept",
+"start": 32.36,
+"end": 32.48
+},
+{
+"text": "jours.",
+"start": 32.56,
+"end": 33.04
+},
+{
+"text": "Le",
+"start": 33.08,
+"end": 33.12
+},
+{
+"text": "lien",
+"start": 33.2,
+"end": 33.28
+},
+{
+"text": "est",
+"start": 33.36,
+"end": 33.44
+},
+{
+"text": "à",
+"start": 33.46,
+"end": 33.48
+},
+{
+"text": "l'écran.",
+"start": 33.5,
+"end": 34.08
+}
+]

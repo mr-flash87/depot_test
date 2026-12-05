@@ -1,0 +1,23 @@
+KAÏS POS — Pub du 05/12/2026 · Angle 9 : Le cahier vs Kaïs POS (écran partagé, voix Hugo)
+Faits vérifiés (src/routes/index.tsx) : caisse rapide avec reçu ; chaque vente déduit le stock, alertes avant la rupture ; chiffre d'affaires et marge du jour ; essai gratuit sans carte.
+
+=== Légende TikTok / Reels (5 hashtags max) ===
+📒 Le cahier VS 🏪 Kaïs POS : ventes, stock, bénéfices du jour… tu choisis quoi ? Essai gratuit 7 jours 👉 kaispos.pixelpub.online
+#commerce #boutique #gestiondestock #logicieldecaisse #kaispos
+
+=== Facebook Ads ===
+Texte principal :
+📒 Le cahier ou 🏪 Kaïs POS ?
+✍️ Le cahier : tu notes les ventes à la main… quand tu as le temps.
+✅ Kaïs POS : chaque vente est enregistrée à la caisse, avec le reçu.
+📦 Le cahier : tu comptes les cartons pour savoir ce qui reste.
+📉 Kaïs POS : chaque vente déduit le stock, avec une alerte avant la rupture.
+🧮 Le cahier : les calculs à la fin du mois.
+📊 Kaïs POS : ton chiffre d'affaires et ta marge du jour, déjà calculés.
+Le cahier peut se perdre. Ta boutique, elle, reste sous contrôle.
+🎁 Essai gratuit 7 jours, sans carte bancaire.
+
+Titre (≤ 40 caractères) : Le cahier ou Kaïs POS ? 📒🏪
+Description : Ventes, stock et bénéfices du jour · Essai gratuit
+Bouton conseillé : S'inscrire (ou « En savoir plus »)
+Lien : https://kaispos.pixelpub.online
