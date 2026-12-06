@@ -47,3 +47,4 @@ Formats : sketch 2 patrons, explainer 1 voix, POV téléphone, conversation mess
 | 2026-12-03 | 2. Rupture surprise → alertes avant la rupture | POV 1 voix (Hugo), écrans Kaïs POS | 2026-12-03/kaispos_2026-12-03_pov-rupture*.mp4 |
 | 2026-12-04 | 3. « Qui a fait cette vente ? » (un compte par caissier, annulations, prix) | Conversation messagerie 2 patrons (sketch), version courte : quota ElevenLabs épuisé | 2026-12-04/kaispos_2026-12-04_qui-a-vendu*.mp4 |
 | 2026-12-05 | 9. Le cahier vs Kaïs POS | Écran partagé 1 voix (Hugo), lignes comparatives | 2026-12-05/kaispos_2026-12-05_cahier-vs-kaispos*.mp4 |
+| 2026-12-06 | 14. Top 3 signes que ta boutique a besoin d'un logiciel de caisse | Top 3 explainer 1 voix (Dave) | 2026-12-06/kaispos_2026-12-06_top3-signes*.mp4 |
