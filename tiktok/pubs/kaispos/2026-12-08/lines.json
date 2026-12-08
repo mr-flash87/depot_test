@@ -1,0 +1,50 @@
+[
+ {
+  "who": "naif",
+  "start": 0.25,
+  "end": 6.7,
+  "text": "Frérot, un client paie en espèces, l'autre par Orange Money, l'autre par Moov… le soir, je m'y perds !"
+ },
+ {
+  "who": "expert",
+  "start": 6.98,
+  "end": 9.264,
+  "text": "Normal, tu mélanges tout dans le même cahier."
+ },
+ {
+  "who": "naif",
+  "start": 9.544,
+  "end": 10.684,
+  "text": "Et toi, tu fais comment ?"
+ },
+ {
+  "who": "expert",
+  "start": 10.964,
+  "end": 20.522,
+  "text": "Kaïs POS. Chaque vente garde son moyen de paiement : espèces, Orange Money, Moov Money ou carte. Et c'est toi qui choisis ceux que tu acceptes."
+ },
+ {
+  "who": "naif",
+  "start": 20.802,
+  "end": 22.783,
+  "text": "Et il faut acheter un gros ordinateur ?"
+ },
+ {
+  "who": "expert",
+  "start": 23.063,
+  "end": 26.522,
+  "text": "Non. Ça marche sur téléphone, tablette ou ordinateur."
+ },
+ {
+  "who": "naif",
+  "start": 26.802,
+  "end": 28.234,
+  "text": "Je teste ça ce soir !"
+ },
+ {
+  "who": "expert",
+  "start": 28.514,
+  "end": 32.544,
+  "text": "Essai gratuit sept jours, sans carte bancaire. Le lien est à l'écran."
+ }
+]

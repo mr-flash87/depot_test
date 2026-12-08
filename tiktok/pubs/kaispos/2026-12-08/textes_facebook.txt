@@ -1,0 +1,20 @@
+KAÏS POS — Pub du 08/12/2026 · Angles 11 + 10 : moyens de paiement (espèces, Orange Money, Moov Money, carte) + téléphone/tablette/ordinateur (sketch 2 patrons)
+Faits vérifiés le 08/12/2026 : chaque vente enregistre son moyen de paiement (sales.payment_method) ; moyens par défaut espèces, Orange Money, Moov Money, carte ; l'entreprise choisit les moyens acceptés (payment-methods) ; FAQ « Ça marche sur téléphone, tablette et ordinateur » ; essai gratuit sans carte. Liste de ventes = exemple.
+
+=== Légende TikTok / Reels (5 hashtags max) ===
+Espèces, Orange Money, Moov, carte… et le soir tu t'y perds ? 😵‍💫 Avec Kaïs POS, chaque vente garde son moyen de paiement 📱 Essai gratuit 7 jours 👉 kaispos.pixelpub.online
+#commerce #orangemoney #boutique #logicieldecaisse #kaispos
+
+=== Facebook Ads ===
+Texte principal :
+Un client paie en espèces, l'autre par Orange Money, l'autre par Moov… et le soir, tu t'y perds ? 😵‍💫
+Avec Kaïs POS :
+💳 Chaque vente garde son moyen de paiement : espèces, Orange Money, Moov Money ou carte
+✅ C'est toi qui choisis les moyens que tu acceptes
+📱 Ça marche sur téléphone, tablette ou ordinateur
+🎁 Essai gratuit 7 jours, sans carte bancaire.
+
+Titre (≤ 40 caractères) : Espèces, Orange, Moov : tout est clair 💳
+Description : Chaque vente garde son moyen de paiement
+Bouton conseillé : S'inscrire (ou « En savoir plus »)
+Lien : https://kaispos.pixelpub.online

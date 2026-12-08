@@ -1,0 +1,158 @@
+{
+ "date": "2026-12-08",
+ "format": "dialogue",
+ "template": "template_dialogue.html",
+ "topic": "Angle 11 (+10) — Espèces, Orange Money, Moov Money, carte : chaque vente garde son moyen de paiement ; téléphone/tablette/ordinateur",
+ "output": "kaispos_2026-12-08_paiements.mp4",
+ "voices": {
+  "naif": "qGwq3bbZd3aOEpsBcuc6 (David)",
+  "expert": "mQS95w8LbLFsF6QihxDH (Dave)"
+ },
+ "sources": [
+  "Lovable Kaïs POS 08/12/2026 : sales.payment_method (migrations 0000/0015), src/lib/payment-methods.ts (espèces, Orange Money, Moov Money, carte ; choix des moyens acceptés par l'entreprise), src/routes/index.tsx (FAQ téléphone/tablette/ordinateur ; « Vente n° 124 · 32 000 F · Orange Money »)"
+ ],
+ "css": ":root{--bg:#F1F2F6;--ink:#0F172A;--blue:#2563EB;--violet:#60A5FA;--grey:#A0A8B8;--line:#DDE1EA}\nhtml,body{background:#F1F2F6} #stage{background-color:#F1F2F6}\n.tag{border-radius:8px} .card{border-radius:18px} .item{border-radius:14px} .btn{border-radius:999px} .sticker{border-radius:12px} #tabs div{border-radius:8px} .who{border-radius:6px}\n#tabs{gap:8px;left:24px;right:24px}#tabs div{font-size:22px;padding:9px 11px;border-width:3px}\n.logo{display:flex;align-items:center;justify-content:center;gap:22px} .logo .ic2{width:120px;height:120px;border-radius:28px;background:#2563EB;display:grid;place-items:center;box-shadow:8px 8px 0 #0F172A} .logo .ic2 svg{width:70px;height:70px;color:#fff;stroke:#fff}\n.brand-t{font-weight:900;font-size:92px;line-height:.92;letter-spacing:-2px;text-align:left;color:#0F172A} .brand-t b{color:#2563EB}\n.mock{background:#fff;border:4px solid #0F172A;border-radius:16px;box-shadow:8px 8px 0 #2563EB;padding:16px 22px;font-weight:800;font-size:30px;color:#0F172A;display:flex;align-items:center;gap:16px;margin-top:18px}\n.mock .dot{width:20px;height:20px;border-radius:50%;flex:none} .mock small{display:block;font-weight:600;font-size:24px;color:#5B6478}\n.red{color:#DC2626} .stampk{display:inline-block;border:6px solid #DC2626;color:#DC2626;font-weight:900;font-size:64px;padding:6px 22px;text-transform:uppercase;border-radius:10px;background:rgba(255,255,255,.85)}\n.cahier{width:430px;height:300px;background:#FFF8E1;border:5px solid #0F172A;border-radius:12px;box-shadow:10px 10px 0 #0F172A;margin:30px auto 0;padding:26px 30px;font-family:inherit;position:relative}\n.cahier .l{height:4px;background:#C9B98A;margin:30px 0}.cahier .h{font-weight:900;font-size:38px;color:#0F172A}\n#panel{container-type:size;background:#F1F2F6;border-left:5px solid #0F172A;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:4.5cqw;padding:6cqw;color:#0F172A}\n#panel .pl{display:flex;align-items:center;gap:3cqw;justify-content:center} #panel .pi{width:16cqw;height:16cqw;border-radius:4cqw;background:#2563EB;display:grid;place-items:center;box-shadow:1.2cqw 1.2cqw 0 #0F172A} #panel .pi svg{width:10cqw;height:10cqw;stroke:#fff;color:#fff}\n#panel .pn{font-weight:900;font-size:12cqw;line-height:.9;text-align:left;letter-spacing:-.3cqw} #panel .pn b{color:#2563EB}\n#panel .ph{font-weight:900;font-size:8cqw;line-height:1.08;text-transform:uppercase} #panel .ph b{color:#2563EB}\n#panel .pc{display:flex;flex-direction:column;gap:1.8cqw;align-items:stretch;width:100%} #panel .pc span{background:#fff;border:.7cqw solid #0F172A;border-radius:2.4cqw;font-weight:800;font-size:4.8cqw;padding:1.8cqw 3cqw;text-align:left}\n#panel .pb{background:#2563EB;color:#fff;border-radius:999px;font-weight:900;font-size:6.4cqw;padding:3.4cqw 6cqw;box-shadow:1.2cqw 1.2cqw 0 #0F172A} #panel .pb small{display:block;font-size:4.2cqw;font-weight:700;text-transform:none}\n#panel .pm{font-weight:700;font-size:4.4cqw;color:#5B6478} #panel .px{display:none;font-weight:900;font-size:10cqw;line-height:1.05;text-transform:uppercase} #panel .px b{color:#2563EB}\n@container (min-aspect-ratio: 1/1){ #panel>*{zoom:.6} #panel{gap:2.4cqh} }\n@container (max-width: 400px){ #panel .ph,#panel .pc,#panel .pm{display:none} #panel{gap:7cqw} #panel .pl{flex-direction:column} #panel .pi{width:40cqw;height:40cqw;border-radius:9cqw} #panel .pi span{font-size:22cqw!important} #panel .pn{font-size:18cqw;text-align:center} #panel .pb{font-size:9.5cqw;padding:5cqw 5cqw;border-radius:6cqw} #panel .pb small{font-size:6.6cqw} #panel .px{display:block} }\n.payc{position:absolute;font-weight:900;font-size:46px;background:#fff;border:5px solid #0F172A;border-radius:999px;padding:14px 28px;box-shadow:8px 8px 0 #2563EB;color:#0F172A}\n.screen{background:#fff;border:6px solid #0F172A;border-radius:32px;box-shadow:12px 12px 0 #2563EB;padding:22px 26px;margin-top:20px}\n.row2{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:32px;padding:14px 0;border-bottom:2px dashed #E5E7EB;color:#0F172A}\n.mb{border-radius:999px;padding:6px 16px;font-size:26px;font-weight:900;color:#fff}\n.ex{display:inline-block;background:#FDE68A;color:#0F172A;font-weight:900;font-size:20px;padding:3px 10px;border-radius:999px;text-transform:uppercase}\n.tg{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:28px;padding:8px 0;color:#0F172A}.tg i{font-style:normal;background:#2563EB;color:#fff;border-radius:999px;padding:2px 14px;font-size:22px}\n.dev{display:flex;justify-content:space-around;margin-top:60px}.dev div{text-align:center;font-weight:900;font-size:34px;color:#0F172A}.dev span{display:block;font-size:140px}\n",
+ "panel": "<div class='pl'><div class='pi'><span style='font-size:9cqw'>🏪</span></div><div class='pn'>Kaïs<br><b>POS</b></div></div><div class='px'>Caisse<br><b>Stock</b><br>Contrôle</div><div class='ph'>Votre boutique, <b>sous contrôle</b></div><div class='pc'><span>📦 Stock en temps réel + alertes</span><span>👤 Un compte par caissier</span><span>🛡️ Chaque annulation tracée</span><span>📈 Bénéfices du jour</span></div><div class='pb'>ESSAI GRATUIT 7 JOURS<small>kaispos.pixelpub.online</small></div><div class='pm'>Sans carte bancaire · Licence à vie</div>",
+ "characters": {
+  "naif": {
+   "img": "assets/avatar_cutout.png",
+   "label": "Le patron"
+  },
+  "expert": {
+   "img": "assets/perso_bleu_cutout.png",
+   "label": "Son pote patron"
+  }
+ },
+ "scenes": [
+  {
+   "start": 0,
+   "end": 6.85,
+   "cast": {
+    "naif": {
+     "x": 330,
+     "h": 880
+    },
+    "expert": {
+     "x": 830,
+     "h": 820,
+     "o": 0.9
+    }
+   },
+   "html": "<span class='tag'>Fin de journée</span><span class='payc' data-at='1.6' data-anim='pop' data-rot='-6' style='left:60px;top:260px'>💵 Espèces</span><span class='payc' data-at='3.0' data-anim='pop' data-rot='5' style='left:420px;top:380px'>🟠 Orange Money</span><span class='payc' data-at='4.4' data-anim='pop' data-rot='-3' style='left:520px;top:500px'>🔵 Moov</span><div class='think' data-at='5.6' style='left:760px;top:640px'>😵‍💫</div>"
+  },
+  {
+   "start": 6.85,
+   "end": 10.8,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 700,
+     "o": 0.9
+    },
+    "expert": {
+     "x": 830,
+     "h": 880
+    }
+   },
+   "html": "<div class='cahier' data-at='0.05' style='margin-top:60px'><div class='h'>📒 CAHIER</div><div style='font-weight:700;font-size:28px;color:#8B6F2B;margin-top:16px'>espèces ? OM ? Moov ?? 🤯</div><div class='l'></div><div class='l'></div></div><div class='center' style='margin-top:40px'><span class='sticker' data-at='0.9' data-rot='-4' style='background:#DC2626'>Tout est mélangé</span></div>"
+  },
+  {
+   "start": 10.8,
+   "end": 20.65,
+   "cast": {
+    "naif": {
+     "x": 200,
+     "h": 560,
+     "o": 0.9
+    },
+    "expert": {
+     "x": 860,
+     "h": 720
+    }
+   },
+   "html": "<div class='screen' data-at='0.2'><div style='display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #E5E7EB;padding-bottom:12px'><span style='font-weight:900;font-size:32px'>🏪 Kaïs POS · Ventes</span><span class='ex'>exemple</span></div><div class='row2' data-at='5.1' data-anim='slide'><span>Vente n° 124 · 32 000 F</span><span class='mb' style='background:#F97316'>Orange Money</span></div><div class='row2' data-at='4.4' data-anim='slide'><span>Vente</span><span class='mb' style='background:#16A34A'>Espèces</span></div><div class='row2' data-at='6.0' data-anim='slide'><span>Vente</span><span class='mb' style='background:#0EA5E9'>Moov Money</span></div><div class='row2' data-at='6.8' data-anim='slide'><span>Vente</span><span class='mb' style='background:#0F172A'>Carte</span></div></div><div class='screen' data-at='7.4' data-anim='drop' style='padding:16px 26px'><div style='font-weight:800;font-size:22px;letter-spacing:2px;color:#64748B'>MOYENS ACCEPTÉS · C'EST TOI QUI CHOISIS</div><div class='tg'><span>Espèces · Orange · Moov · Carte</span><i>✓</i></div></div>"
+  },
+  {
+   "start": 20.65,
+   "end": 26.65,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 700,
+     "o": 0.95
+    },
+    "expert": {
+     "x": 830,
+     "h": 800
+    }
+   },
+   "html": "<div class='title' data-at='0.05' style='text-align:center;margin-top:30px'>Un <b>gros ordinateur</b> ? 🤔</div><div class='dev'><div data-at='3.9' data-anim='pop'><span>📱</span>Téléphone</div><div data-at='4.6' data-anim='pop'><span>📲</span>Tablette</div><div data-at='5.4' data-anim='pop'><span>💻</span>Ordinateur</div></div>"
+  },
+  {
+   "start": 26.65,
+   "end": 33.3,
+   "cast": {
+    "naif": {
+     "x": 240,
+     "h": 700,
+     "o": 0.95
+    },
+    "expert": {
+     "x": 830,
+     "h": 800
+    }
+   },
+   "html": "<div class='card' data-at='0.05' style='margin-top:10px;padding:36px 30px'><div class='logo'><div class='ic2'><i data-icon='store'></i></div><div class='brand-t'>Kaïs<br><b>POS</b></div></div><div class='center' style='font-weight:800;font-size:32px;margin-top:22px;color:#5B6478'>Votre boutique, sous contrôle.</div></div><div class='center' style='margin-top:36px'><span class='sticker' data-at='0.5' data-rot='-3'>Essai gratuit 7 jours</span></div><div class='center' style='margin-top:30px'><span class='btn' data-at='2.4' style='font-size:40px;padding:22px 36px;text-transform:none'>kaispos.pixelpub.online</span></div><div class='center' style='margin-top:22px;font-weight:700;font-size:28px;color:#5B6478' data-at='2.8'>Sans carte bancaire · Licence à vie</div>"
+  }
+ ],
+ "lines": [
+  {
+   "who": "naif",
+   "start": 0.25,
+   "end": 6.7,
+   "text": "Frérot, un client paie en espèces, l'autre par Orange Money, l'autre par Moov… le soir, je m'y perds !"
+  },
+  {
+   "who": "expert",
+   "start": 6.98,
+   "end": 9.264,
+   "text": "Normal, tu mélanges tout dans le même cahier."
+  },
+  {
+   "who": "naif",
+   "start": 9.544,
+   "end": 10.684,
+   "text": "Et toi, tu fais comment ?"
+  },
+  {
+   "who": "expert",
+   "start": 10.964,
+   "end": 20.522,
+   "text": "Kaïs POS. Chaque vente garde son moyen de paiement : espèces, Orange Money, Moov Money ou carte. Et c'est toi qui choisis ceux que tu acceptes."
+  },
+  {
+   "who": "naif",
+   "start": 20.802,
+   "end": 22.783,
+   "text": "Et il faut acheter un gros ordinateur ?"
+  },
+  {
+   "who": "expert",
+   "start": 23.063,
+   "end": 26.522,
+   "text": "Non. Ça marche sur téléphone, tablette ou ordinateur."
+  },
+  {
+   "who": "naif",
+   "start": 26.802,
+   "end": 28.234,
+   "text": "Je teste ça ce soir !"
+  },
+  {
+   "who": "expert",
+   "start": 28.514,
+   "end": 32.544,
+   "text": "Essai gratuit sept jours, sans carte bancaire. Le lien est à l'écran."
+  }
+ ]
+}
