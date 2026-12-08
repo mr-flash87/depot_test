@@ -20,7 +20,7 @@ Modèle de référence : `pubs/kaispos/2026-11-25/episode.json` (champ `css` = c
 - Interdit : chiffres inventés (clients, ventes, gains), faux témoignages présentés comme réels, promesse de « zéro vol » ou de profits.
 
 ## Charte
-Fond gris clair #F1F2F6, bleu #2563EB, encre #0F172A ; logo carré bleu + icône boutique + « Kaïs POS ».
+Fond gris clair #F1F2F6, bleu #2563EB (boutons, accents), encre #0F172A. LOGO (depuis le 08/12, demande de l'utilisateur : « trop chargé ») : simple et NOIR — carré noir arrondi avec boutique blanche (tiktok/assets/kaispos/logo_mark.svg) + « Kaïs POS » en noir sur une ligne. Ne plus utiliser l'ancien logo bleu ni « POS » en bleu. Déjà intégré dans le css/panel de 2026-11-25/episode.json (modèle).
 Personnages : patron inquiet = assets/avatar_cutout.png (voix David `qGwq3bbZd3aOEpsBcuc6`), ami patron / expert = assets/perso_bleu_cutout.png (voix Dave `mQS95w8LbLFsF6QihxDH`), narrateur explainer : Hugo `3Tp5mYhT9wrfnry9pzvV`. eleven_v4, 1 prise par réplique, jamais relancer.
 
 ## Banque d'angles (un différent chaque jour, re-vérifier le fait concerné)
