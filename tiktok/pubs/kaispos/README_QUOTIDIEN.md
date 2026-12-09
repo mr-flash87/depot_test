@@ -11,7 +11,7 @@ Modèle de référence : `pubs/kaispos/2026-11-25/episode.json` (champ `css` = c
 - Un compte par caissier : aucune vente sans auteur.
 - Journal anti-fraude : annulations motivées, validées par un responsable, chaque action tracée ; prix fixés par le propriétaire.
 - Bénéfices du jour (chiffre d'affaires et marge, par caissier).
-- Rapport quotidien des ventes par email.
+- ⚠ Rapport quotidien des ventes par email : PAS encore disponible (seulement dans roadmap.md, vérifié le 09/12) → ne pas en parler.
 - Licence à vie, paiement unique. Prix en FCFA (ne jamais afficher un prix non vu dans le projet).
 - Essai gratuit 7 jours, sans carte bancaire.
 - Fonctionne sur téléphone, tablette, ordinateur.
@@ -29,7 +29,7 @@ Personnages : patron inquiet = assets/avatar_cutout.png (voix David `qGwq3bbZd3a
 3. « Qui a fait cette vente ? » → un compte par caissier
 4. Annulations louches → journal anti-fraude, validation par un responsable
 5. Combien j'ai gagné aujourd'hui ? → bénéfices du jour, marge par caissier
-6. Patron en voyage / au marché → rapport quotidien par email
+6. (en attente) Rapport quotidien par email — seulement quand la fonction sera livrée
 7. Abonnement mensuel vs licence à vie, paiement unique
 8. Essai gratuit 7 jours sans carte : « teste avant de payer »
 9. Le cahier vs Kaïs POS (avant/après en écran partagé)
@@ -50,3 +50,4 @@ Formats : sketch 2 patrons, explainer 1 voix, POV téléphone, conversation mess
 | 2026-12-06 | 14. Top 3 signes que ta boutique a besoin d'un logiciel de caisse | Top 3 explainer 1 voix (Dave) | 2026-12-06/kaispos_2026-12-06_top3-signes*.mp4 |
 | 2026-12-07 | — (pas de pub : la tâche s'est déclenchée mais n'a rien produit) | — | — |
 | 2026-12-08 | 11. Paiements (espèces, Orange Money, Moov Money, carte) + 10. téléphone/tablette/ordinateur | Sketch 2 patrons | 2026-12-08/kaispos_2026-12-08_paiements*.mp4 |
+| 2026-12-09 | 13. POV fin de journée (bénéfices du jour : CA, marge, par caissier) | POV 1 voix (Dave), nouveau logo noir | 2026-12-09/kaispos_2026-12-09_pov-fin-de-journee*.mp4 |
