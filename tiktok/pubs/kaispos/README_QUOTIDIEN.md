@@ -1,5 +1,7 @@
 # Kaïs POS — pub quotidienne (remplace Booster Perso depuis le 02/12/2026)
 
+> ⏸ ARRÊTÉE le 09/12/2026 à la demande de l'utilisateur (« Arrête la génération des vidéos ») : la tâche quotidienne est désactivée.
+
 Produit : **Kaïs POS**, logiciel de caisse et de gestion de stock — https://kaispos.pixelpub.online
 Projet Lovable : id `f138ac67-1495-4b3d-9e93-6b2fc8fbee48` (landing : src/routes/index.tsx).
 Dossier Drive : « KAISPOS - Pubs » (id `10SmPtKnJFVlvy0nLUAxjF_U_scoZWvGm`).
